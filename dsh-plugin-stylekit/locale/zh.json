@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "样式库",
+    "description": "在对话、轨迹、统计旁边增加一个「样式」页签。浏览 StyleKit 设计风格库，一键把某个风格的设计提示词发送到当前对话。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "@local/stylekit-styles",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "StyleKit design style library for DeepSeek Harness: browse design styles in a Conversation View tab and inject a style prompt into the chat.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./assets/*": "./assets/*",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "styles-rules.json",
+    "locale/*.json",
+    "docs",
+    "assets",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}

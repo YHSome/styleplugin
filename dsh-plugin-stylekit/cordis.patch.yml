@@ -1,0 +1,3 @@
+- insert:
+    - id: stylekit-styles
+      name: '@local/stylekit-styles'

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "StyleKit styles",
+    "description": "Adds a Styles tab beside Chat, Trajectory and Statistics. Browse the StyleKit design-style library and send a style's design prompt into the current conversation with one click.",
+    "detail": "docs/DETAIL.md"
+  }
+}
